@@ -9,8 +9,8 @@
 - [默认中文主页](profile/README.md)
 - [English](profile/README.en.md)
 - [原中文入口](profile/README.zh-CN.md)
-- [Open Node 标志](assets/open-node.svg) · [方形头像](assets/avatar.jpg)。GitHub 组织头像须在组织设置中单独上传。
-- [动态横幅](assets/platform.svg)用于组织首页，内嵌标志以便独立显示。[静态分享图](assets/banner.jpg)与官网保持一致。
+- [协同之核标志](assets/open-node.svg) · [文字圆章头像](assets/avatar.jpg) · [圆章源文件](assets/avatar.svg)。GitHub 组织头像须在组织设置中单独上传。
+- [动态横幅](assets/platform.svg)用于组织首页，内嵌标志以便独立显示。[静态分享图](assets/banner.jpg)采用陶红与米白配色。
 
 ## 多语言维护
 
